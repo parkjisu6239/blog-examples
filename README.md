@@ -10,6 +10,7 @@
 | [`refresh-single-flight/`](./refresh-single-flight) | 만료 토큰으로 동시에 나간 요청 10개가 서버 측 갱신 10회가 되는 구조와, 요청 인터셉터의 갱신 게이트로 1회가 되는 구조 비교(의존성 없음, `npm start`) | 토큰 만료 순간 동시에 나간 요청 10개, 토큰 갱신은 한 번만: Axios 인터셉터로 만든 갱신 게이트 |
 | [`ws-voice-pcm/`](./ws-voice-pcm) | 마이크 Float32 입력을 AudioWorklet에서 16kHz Int16 PCM으로 바꾸고 9600바이트(0.3초) 조각으로 자르는 변환 함수와 셀프 체크(의존성 없음, `npm start`) | socket.io 없이 순수 WebSocket으로 만든 AI 음성 채팅: 재연결, 핑퐁, AudioWorklet 16kHz PCM |
 | [`storybook-static-assets/`](./storybook-static-assets) | 정적 빌드 속 루트 절대경로를 이미지 서버 주소·상대경로로 나누고, CORS가 필요한 CSS mask 이미지만 빌드에 싣는 치환 함수와 셀프 체크(의존성 없음, `npm start`) | 운영 중인 Next.js 서비스에 스토리북 붙이기: 정적 배포에서 이미지와 CSS mask가 사라질 때 |
+| [`handwriting-llm-ocr/`](./handwriting-llm-ocr) | LLM이 낸 줄·조각 JSON을 고정 출력 규격(식은 글자, 분수·거듭제곱만 수식)으로 바꾸는 정규화 함수와, 완전 일치·CER·지어낸 낱말 비율을 세는 채점 스크립트(의존성 없음, `python3 normalize.py`) | 손글씨 수학 답안을 LLM으로 읽어 보기: Tesseract 50%에서 LLM 워크플로 프로토타입까지 |
 
 ```bash
 cd <폴더>
