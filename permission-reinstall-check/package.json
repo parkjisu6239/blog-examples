@@ -1,0 +1,8 @@
+{
+  "name": "permission-reinstall-check",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/decide.mjs"
+  }
+}
