@@ -1,0 +1,8 @@
+{
+  "name": "webview-alarm-planner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/check.mjs"
+  }
+}

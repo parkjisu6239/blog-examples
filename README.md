@@ -12,6 +12,7 @@
 | [`storybook-static-assets/`](./storybook-static-assets) | 정적 빌드 속 루트 절대경로를 이미지 서버 주소·상대경로로 나누고, CORS가 필요한 CSS mask 이미지만 빌드에 싣는 치환 함수와 셀프 체크(의존성 없음, `npm start`) | 운영 중인 Next.js 서비스에 스토리북 붙이기: 정적 배포에서 이미지와 CSS mask가 사라질 때 |
 | [`handwriting-llm-ocr/`](./handwriting-llm-ocr) | LLM이 낸 줄·조각 JSON을 고정 출력 규격(식은 글자, 분수·거듭제곱만 수식)으로 바꾸는 정규화 함수와, 완전 일치·CER·지어낸 낱말 비율을 세는 채점 스크립트(의존성 없음, `python3 normalize.py`) | 손글씨 수학 답안을 LLM으로 읽어 보기: Tesseract 50%에서 LLM 워크플로 프로토타입까지 |
 | [`permission-reinstall-check/`](./permission-reinstall-check) | 런타임 권한은 허용인데 AppOps가 `ignore`인 상태를 찾는 판정, 하루 재설치 한도, 점검 중 버튼 잠금을 순수 함수로 옮긴 셀프 체크와 안드로이드·React 설명용 코드(의존성 없음, `npm start`) | 안드로이드 태블릿에서 권한 허용이 안 될 때: 웹뷰에서 앱 권한을 실시간 점검하고 재설치로 복구하기 |
+| [`webview-alarm-planner/`](./webview-alarm-planner) | 웹이 "지금 앱에 맡길 알람"을 고르는 순수 함수(오늘 남은 것만, 없으면 다음 날, 재알람 회차·상한)와 셀프 체크(의존성 없음, `npm start`) | 웹이 안드로이드 알람 다루는 법: Flutter 웹뷰 브릿지와 OS 제약 |
 
 ```bash
 cd <폴더>
